@@ -1,0 +1,9 @@
+{
+  "upload_type": "dataset",
+  "title": "Official free supplier lookups by country",
+  "description": "For each country, the official, free web lookup where anyone can check a company's tax or business registration number: who runs it, what it shows, the lookup URL and the language. One row per country, CSV and JSON. Every link points to the government body's own site.",
+  "creators": [{ "name": "Eklekta VendorCheck" }],
+  "license": "cc-by-4.0",
+  "keywords": ["company registers", "VAT", "tax identification number", "supplier verification", "open data"],
+  "related_identifiers": [{ "identifier": "https://vendorcheck.eklekta.net/official-registers/", "relation": "isDocumentedBy", "resource_type": "dataset" }]
+}

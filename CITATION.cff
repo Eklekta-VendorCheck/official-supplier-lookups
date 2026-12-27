@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Official free supplier lookups by country"
+type: dataset
+authors:
+  - name: "Eklekta VendorCheck"
+version: "2026.12"
+date-released: "2026-12-27"
+license: CC-BY-4.0
+url: "https://vendorcheck.eklekta.net/official-registers/"
+repository-code: "https://github.com/Eklekta-VendorCheck/official-supplier-lookups"
+keywords:
+  - company registers
+  - VAT
+  - tax identification number
+  - supplier verification
+  - open data
